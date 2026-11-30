@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ELVORN — Profil Studio Sablon Kaos &amp; Panduan Gratis E-Book</title>
+    <title>ELVORN — E-Katalog &amp; Penawaran Spesial Pelanggan</title>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -66,7 +66,6 @@
             overflow-x: hidden;
         }
 
-        /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 6px;
             height: 6px;
@@ -85,7 +84,6 @@
             background: #363D3A;
         }
 
-        /* Custom Select Arrow */
         select.studio-select {
             appearance: none;
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238E9491' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
@@ -94,12 +92,10 @@
             background-size: 16px;
         }
 
-        /* Studio Ambient Glow */
         .studio-glow-bg {
             background: radial-gradient(circle at 50% 45%, rgba(34, 154, 101, 0.22) 0%, rgba(19, 22, 21, 0.9) 58%, #0B0D0C 100%);
         }
 
-        /* 3D E-Book Cover Perspective */
         .ebook-perspective {
             perspective: 1100px;
         }
@@ -120,7 +116,6 @@
                 0 0 54px rgba(41, 179, 115, 0.28);
         }
 
-        /* Highlight Pulse when scrolling to Lead Magnet */
         @keyframes highlightRing {
             0% {
                 box-shadow: 0 0 0 0 rgba(41, 179, 115, 0.55);
@@ -139,7 +134,6 @@
             animation: highlightRing 1.3s ease-out;
         }
 
-        /* Smooth Fade-in Animation */
         .fade-in {
             animation: fadeIn 0.35s ease-out;
         }
@@ -182,11 +176,11 @@
 
             <!-- Desktop Navigation Links -->
             <nav class="hidden md:flex items-center gap-7 text-sm">
-                <a href="#profil" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Profil</a>
-                <a href="#alur-pemesanan" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Alur
+                <a href="#profil" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Kenapa ELVORN</a>
+                <a href="#alur-pemesanan" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Cara
                     Order</a>
-                <a href="#lead-magnet" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">E-Book
-                    Gratis</a>
+                <a href="#lead-magnet" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Penawaran
+                    &amp; Katalog</a>
             </nav>
 
             <!-- Desktop CTA & Mobile Menu Button -->
@@ -198,7 +192,7 @@
                         <polyline points="7 10 12 15 17 10" />
                         <line x1="12" y1="15" x2="12" y2="3" />
                     </svg>
-                    <span>Unduh Panduan Gratis</span>
+                    <span>Klaim Penawaran &amp; Katalog</span>
                 </button>
 
                 <!-- Mobile Menu Toggle -->
@@ -223,13 +217,14 @@
         <div id="mobile-menu"
             class="hidden md:hidden border-t border-[#1E2321] bg-[#0D100F] px-5 py-4 space-y-2.5 fade-in">
             <a href="#profil" onclick="closeMobileMenu()"
-                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Profil</a>
+                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Kenapa
+                ELVORN</a>
             <a href="#alur-pemesanan" onclick="closeMobileMenu()"
-                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Alur
+                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Cara
                 Order</a>
             <a href="#lead-magnet" onclick="closeMobileMenu()"
-                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">E-Book
-                Gratis</a>
+                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Penawaran
+                &amp; Katalog</a>
             <button type="button" onclick="closeMobileMenu(); scrollToLeadMagnet();"
                 class="w-full mt-2 py-2.5 px-4 rounded-xl bg-[#229A65] hover:bg-[#29B373] text-white text-sm font-semibold transition flex items-center justify-center gap-2">
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -237,38 +232,38 @@
                     <polyline points="7 10 12 15 17 10" />
                     <line x1="12" y1="15" x2="12" y2="3" />
                 </svg>
-                <span>Unduh Panduan Gratis</span>
+                <span>Klaim Penawaran &amp; Katalog</span>
             </button>
         </div>
     </header>
 
     <main id="top" class="flex-1">
         <!-- =================================================================== -->
-        <!-- 2. HERO SECTION (BRAND PROFILE & HOOK)                              -->
+        <!-- 2. HERO SECTION (CUSTOMER OFFER & E-CATALOG HOOK)                   -->
         <!-- =================================================================== -->
         <section class="relative overflow-hidden border-b border-[#1E2321]">
             <div class="max-w-[1240px] mx-auto px-5 sm:px-8 py-12 sm:py-16 lg:py-20">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-                    <!-- Left Column: Profile Hook & CTAs -->
+                    <!-- Left Column: Offer Hook & CTAs -->
                     <div class="lg:col-span-7 space-y-6">
                         <div
                             class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#161A18] border border-[#2F3633] text-xs font-medium text-[#D1D5DB]">
-                            <span class="w-2 h-2 rounded-full bg-[#29B373]"></span>
-                            <span>ELVORN • Sablon Kaos &amp; Apparel Studio</span>
+                            <span class="w-2 h-2 rounded-full bg-[#D4A857]"></span>
+                            <span>Penawaran Eksklusif Calon Pelanggan ELVORN</span>
                         </div>
 
                         <h1
                             class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[50px] text-[#F5F7F6] leading-[1.13] tracking-tight">
-                            Bikin Kaos Komunitas, Event &amp; Brand <span class="text-[#29B373]">Tanpa Ribet, Tanpa
-                                Molor.</span>
+                            Penawaran Spesial Produksi Kaos: <span class="text-[#29B373]">Katalog Harga, Gratis Mockup
+                                &amp; Slot Prioritas.</span>
                         </h1>
 
                         <p class="text-sm sm:text-base text-[#8E9491] leading-relaxed max-w-2xl">
-                            <strong class="text-[#F5F7F6] font-semibold">ELVORN</strong> adalah studio produksi custom
-                            apparel yang mengutamakan kenyamanan bahan <strong class="text-[#D1D5DB] font-medium">Cotton
-                                Combed 30s &amp; 24s</strong>, hasil sablon <strong
-                                class="text-[#D1D5DB] font-medium">DTF &amp; Plastisol</strong> presisi, kalender kuota
-                            harian yang transparan, serta pantauan progres produksi secara real-time.
+                            Rencana bikin kaos komunitas, panitia event, atau brand clothing? Dapatkan akses <strong
+                                class="text-[#F5F7F6] font-semibold">E-Katalog Penawaran Resmi ELVORN</strong> berisi
+                            daftar harga grosir <strong class="text-[#D1D5DB] font-medium">Cotton Combed 30s &amp;
+                                24s</strong>, bonus gratis mockup desain sebelum produksi, serta promo potongan harga
+                            khusus pemesanan bulan ini.
                         </p>
 
                         <!-- Primary & Secondary CTAs -->
@@ -281,12 +276,13 @@
                                     <polyline points="7 10 12 15 17 10" />
                                     <line x1="12" y1="15" x2="12" y2="3" />
                                 </svg>
-                                <span>Unduh E-Book Panduan Gratis</span>
+                                <span>Dapatkan Penawaran &amp; E-Katalog</span>
                             </button>
 
-                            <a href="#alur-pemesanan"
+                            <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank"
+                                rel="noopener noreferrer"
                                 class="px-6 py-3.5 rounded-xl border border-[#2F3633] hover:border-[#F5F7F6] bg-[#131615] text-[#F5F7F6] font-medium text-sm transition">
-                                Lihat Alur Pemesanan
+                                Cek Slot Kalender Produksi
                             </a>
                         </div>
 
@@ -336,8 +332,8 @@
                                     </svg>
                                 </span>
                                 <div class="leading-tight">
-                                    <p class="text-xs font-bold text-[#F5F7F6]">5 Tahap Tracking</p>
-                                    <p class="text-[11px] text-[#8E9491] mt-0.5">Progres Real-Time</p>
+                                    <p class="text-xs font-bold text-[#F5F7F6]">Gratis Mockup</p>
+                                    <p class="text-[11px] text-[#8E9491] mt-0.5">Preview Sebelum Cetak</p>
                                 </div>
                             </div>
                         </div>
@@ -351,9 +347,9 @@
                             <div class="w-full flex items-center justify-between mb-6 relative z-10">
                                 <span
                                     class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#D4A857] text-[#1A1408] text-[11px] font-bold tracking-wide shadow">
-                                    GRATIS • PDF
+                                    PENAWARAN SPESIAL • PDF
                                 </span>
-                                <span class="text-[11px] text-[#8E9491] font-medium">Edisi Terbaru 2026</span>
+                                <span class="text-[11px] text-[#8E9491] font-medium">E-Katalog 2026</span>
                             </div>
 
                             <!-- 3D Styled E-Book Cover -->
@@ -361,18 +357,16 @@
                                 onclick="scrollToLeadMagnet()">
                                 <div
                                     class="ebook-3d relative w-[235px] sm:w-[260px] h-[335px] sm:h-[365px] rounded-r-2xl rounded-l-md bg-gradient-to-br from-[#1C2320] via-[#131716] to-[#0B0D0C] border border-[#2F3633] p-5 flex flex-col justify-between overflow-hidden">
-                                    <!-- Book Spine Accent -->
                                     <div
                                         class="absolute inset-y-0 left-0 w-3.5 bg-gradient-to-r from-[#229A65] via-[#19744B] to-transparent opacity-90">
                                     </div>
                                     <div class="absolute inset-y-0 left-3.5 w-[1px] bg-white/10"></div>
 
-                                    <!-- Decorative Subtle Grid Lines -->
                                     <div
                                         class="absolute -right-12 -top-12 w-36 h-36 rounded-full bg-[#229A65]/15 blur-2xl pointer-events-none">
                                     </div>
 
-                                    <!-- Cover Header: ELVORN Logo -->
+                                    <!-- Cover Header -->
                                     <div class="pl-3 flex items-center justify-between relative z-10">
                                         <div class="flex items-center gap-1.5">
                                             <svg class="h-4 w-auto" viewBox="0 0 88 44" fill="none"
@@ -388,12 +382,12 @@
                                                 class="font-display font-bold text-[10px] tracking-[0.18em] text-[#F5F7F6]">ELVORN</span>
                                         </div>
                                         <span
-                                            class="text-[9px] font-semibold px-2 py-0.5 rounded bg-[#229A65]/20 text-[#6EE7B7] border border-[#29B373]/30">
-                                            OFFICIAL GUIDE
+                                            class="text-[9px] font-semibold px-2 py-0.5 rounded bg-[#D4A857]/20 text-[#D4A857] border border-[#D4A857]/40">
+                                            SPECIAL OFFER
                                         </span>
                                     </div>
 
-                                    <!-- Cover Center Artwork (Minimalist T-Shirt Wireframe SVG) -->
+                                    <!-- Cover Center Artwork -->
                                     <div class="pl-3 my-2 flex flex-col items-center relative z-10">
                                         <svg class="w-24 h-24 opacity-95 drop-shadow-md" viewBox="0 0 200 200"
                                             fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -415,10 +409,10 @@
                                         <div class="w-8 h-0.5 bg-[#D4A857] rounded-full"></div>
                                         <h2
                                             class="font-display font-extrabold text-[15px] sm:text-base leading-snug text-[#F5F7F6] tracking-tight">
-                                            PANDUAN LENGKAP BIKIN KAOS KOMUNITAS &amp; APPAREL
+                                            PENAWARAN SPESIAL &amp; E-KATALOG PELANGGAN
                                         </h2>
                                         <p class="text-[10px] text-[#8E9491] leading-relaxed">
-                                            Bahan, Sablon DTF/Plastisol, Standar Desain &amp; Anti Boncos Budget.
+                                            Daftar Harga Paket, Promo Produksi, Size Chart &amp; Bonus Mockup Desain.
                                         </p>
                                     </div>
                                 </div>
@@ -426,7 +420,7 @@
 
                             <!-- Caption Below Mockup -->
                             <p class="text-xs text-[#A3A9A6] text-center mt-6 relative z-10">
-                                Klik buku atau isi form di bawah untuk membuka link unduhan PDF gratis.
+                                Isi data rencana pesanan di bawah untuk membuka E-Katalog &amp; Promo Pelanggan.
                             </p>
                         </div>
                     </div>
@@ -440,13 +434,14 @@
         <section id="profil" class="py-16 sm:py-20 border-b border-[#1E2321]">
             <div class="max-w-[1240px] mx-auto px-5 sm:px-8">
                 <div class="max-w-2xl mb-10">
-                    <span class="text-xs font-semibold uppercase tracking-widest text-[#29B373]">Profil Studio</span>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-[#29B373]">Benefit
+                        Pelanggan</span>
                     <h2 class="font-display font-bold text-2xl sm:text-4xl text-[#F5F7F6] mt-2 leading-tight">
-                        Kenapa Komunitas &amp; Panitia Event Memilih ELVORN?
+                        Keuntungan Produksi Kaos Langsung di Studio ELVORN
                     </h2>
                     <p class="text-sm sm:text-base text-[#8E9491] mt-3 leading-relaxed">
-                        Kami menggabungkan kualitas sablon standar distro dengan sistem pre-order yang rapi, terukur,
-                        dan bisa kamu pantau kapan saja.
+                        Kami memberikan penawaran kualitas standar distro dengan sistem jadwal transparan agar pesanan
+                        acara atau brand kamu aman tepat waktu.
                     </p>
                 </div>
 
@@ -549,7 +544,7 @@
                     </div>
                     <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank" rel="noopener noreferrer"
                         class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#161A18] border border-[#2F3633] hover:border-[#29B373] text-xs sm:text-sm font-semibold text-[#F5F7F6] transition self-start md:self-auto">
-                        <span>Coba Aplikasi Booking</span>
+                        <span>Buka Aplikasi Booking</span>
                         <svg class="w-4 h-4 text-[#29B373]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.2">
                             <line x1="5" y1="12" x2="19" y2="12" />
@@ -694,11 +689,10 @@
         </section>
 
         <!-- =================================================================== -->
-        <!-- 5. LEAD MAGNET SECTION — FORM DOWNLOAD E-BOOK (#lead-magnet)        -->
+        <!-- 5. LEAD MAGNET SECTION — PENAWARAN SPESIAL PELANGGAN (#lead-magnet) -->
         <!-- =================================================================== -->
         <section id="lead-magnet" class="py-16 sm:py-24 relative">
             <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
-                <!-- Highlighted Dark Container with Emerald Border Accent -->
                 <div id="lead-magnet-card"
                     class="bg-[#131615] border border-[#29B373]/45 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-2xl relative overflow-hidden">
                     <!-- Ambient Corner Glow -->
@@ -710,28 +704,31 @@
                     </div>
 
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
-                        <!-- Left Column: E-Book Value Proposition & Checklist -->
+                        <!-- Left Column: Customer Offer Value Proposition -->
                         <div class="lg:col-span-6 space-y-6">
                             <div
-                                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#229A65]/20 border border-[#29B373]/40 text-xs font-semibold text-[#6EE7B7]">
+                                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#D4A857]/20 border border-[#D4A857]/40 text-xs font-semibold text-[#D4A857]">
                                 <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.2">
-                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-                                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                                    <path d="M20 12v10H4V12" />
+                                    <path d="M2 7h20v5H2z" />
+                                    <path d="M12 22V7" />
+                                    <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+                                    <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
                                 </svg>
-                                <span>GRATIS: E-Book &amp; Buku Panduan Produksi Kaos</span>
+                                <span>PENAWARAN KHUSUS PELANGGAN BARU</span>
                             </div>
 
                             <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-[#F5F7F6] leading-tight">
-                                Panduan Praktis Bikin Kaos Komunitas &amp; Event Anti Boncos
+                                E-Katalog Harga &amp; Penawaran Produksi Kaos ELVORN
                             </h2>
 
                             <p class="text-sm text-[#8E9491] leading-relaxed">
-                                Dirangkum langsung dari pengalaman produksi studio ELVORN agar kamu bisa menentukan
-                                bahan, teknik sablon, dan jadwal produksi tanpa drama.
+                                Klaim penawaran eksklusif ini sebelum kamu melakukan pemesanan di ELVORN untuk
+                                mendapatkan rincian paket harga terbaik &amp; bonus produksi:
                             </p>
 
-                            <!-- Checklist of What's Inside -->
+                            <!-- Checklist Penawaran Pelanggan -->
                             <ul class="space-y-3.5 pt-1">
                                 <li class="flex items-start gap-3">
                                     <span
@@ -741,9 +738,10 @@
                                             <polyline points="20 6 9 17 4 12" />
                                         </svg>
                                     </span>
-                                    <span class="text-sm text-[#D1D5DB]">Perbandingan lengkap <strong
-                                            class="text-[#F5F7F6] font-semibold">Cotton Combed 30s vs 24s</strong>
-                                        sesuai kebutuhan acara</span>
+                                    <span class="text-sm text-[#D1D5DB]"><strong
+                                            class="text-[#F5F7F6] font-semibold">Price List Paket Komunitas, Event &amp;
+                                            Brand</strong> (mulai dari 12 pcs hingga 100+ pcs dengan harga bertingkat
+                                        lebih hemat)</span>
                                 </li>
 
                                 <li class="flex items-start gap-3">
@@ -754,9 +752,9 @@
                                             <polyline points="20 6 9 17 4 12" />
                                         </svg>
                                     </span>
-                                    <span class="text-sm text-[#D1D5DB]">Cara memilih <strong
-                                            class="text-[#F5F7F6] font-semibold">Sablon DTF vs Plastisol</strong> biar
-                                        hasil maksimal &amp; hemat budget</span>
+                                    <span class="text-sm text-[#D1D5DB]"><strong
+                                            class="text-[#F5F7F6] font-semibold">Bonus Gratis Mockup Digital &amp; Cek
+                                            File Desain</strong> dari tim desainer ELVORN sebelum naik cetak</span>
                                 </li>
 
                                 <li class="flex items-start gap-3">
@@ -767,9 +765,9 @@
                                             <polyline points="20 6 9 17 4 12" />
                                         </svg>
                                     </span>
-                                    <span class="text-sm text-[#D1D5DB]">Standar file desain siap cetak (<strong
-                                            class="text-[#F5F7F6] font-semibold">resolusi, warna, ukuran area
-                                            sablon</strong>)</span>
+                                    <span class="text-sm text-[#D1D5DB]"><strong
+                                            class="text-[#F5F7F6] font-semibold">Katalog Warna Kain &amp; Size Chart
+                                            Resmi (S–XXL)</strong> untuk memudahkan pendataan anggota tim kamu</span>
                                 </li>
 
                                 <li class="flex items-start gap-3">
@@ -780,43 +778,63 @@
                                             <polyline points="20 6 9 17 4 12" />
                                         </svg>
                                     </span>
-                                    <span class="text-sm text-[#D1D5DB]">Checklist timeline produksi &amp; cara mengatur
-                                        pembagian ukuran (<strong
-                                            class="text-[#F5F7F6] font-semibold">S–XL</strong>)</span>
+                                    <span class="text-sm text-[#D1D5DB]"><strong
+                                            class="text-[#F5F7F6] font-semibold">Penawaran Sample Satuan (Rp
+                                            65.000)</strong> bagi yang ingin cek kualitas bahan &amp; sablon sebelum
+                                        order massal</span>
                                 </li>
                             </ul>
                         </div>
 
-                        <!-- Right Column: Interactive Form / Success Unlock Card -->
+                        <!-- Right Column: Interactive Customer Offer Form / Success Unlock Card -->
                         <div class="lg:col-span-6">
                             <div class="bg-[#161A18] border border-[#2F3633] rounded-2xl p-6 sm:p-7 shadow-xl">
 
                                 <!-- FORM VIEW -->
                                 <div id="ebook-form-view" class="fade-in">
                                     <div class="mb-5">
-                                        <h3 class="font-display font-bold text-lg sm:text-xl text-[#F5F7F6]">Isi Data
-                                            untuk Akses Download</h3>
-                                        <p class="text-xs text-[#8E9491] mt-1">Link PDF Google Drive akan langsung
-                                            terbuka setelah kamu mengirim form ini.</p>
+                                        <h3 class="font-display font-bold text-lg sm:text-xl text-[#F5F7F6]">Klaim
+                                            E-Katalog &amp; Penawaran Harga</h3>
+                                        <p class="text-xs text-[#8E9491] mt-1">Isi rencana pesananmu untuk membuka file
+                                            E-Katalog Penawaran PDF &amp; klaim bonus konsultasi desain.</p>
                                     </div>
 
                                     <form id="lead-magnet-form" onsubmit="handleLeadMagnetSubmit(event)"
                                         class="space-y-4">
                                         <div>
                                             <label for="input-nama"
-                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Nama
-                                                Lengkap</label>
+                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Nama Pemesan /
+                                                Koordinator</label>
                                             <input id="input-nama" type="text" required
                                                 placeholder="Contoh: Andi Pratama"
                                                 class="w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] placeholder-[#6B7280] focus:outline-none transition" />
                                         </div>
 
-                                        <div>
-                                            <label for="input-wa"
-                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Nomor
-                                                WhatsApp</label>
-                                            <input id="input-wa" type="tel" required placeholder="0812-xxxx-xxxx"
-                                                class="w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] placeholder-[#6B7280] focus:outline-none transition" />
+                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                            <div>
+                                                <label for="input-wa"
+                                                    class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Nomor
+                                                    WhatsApp Aktif</label>
+                                                <input id="input-wa" type="tel" required placeholder="0812-xxxx-xxxx"
+                                                    class="w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] placeholder-[#6B7280] focus:outline-none transition" />
+                                            </div>
+
+                                            <div>
+                                                <label for="input-jumlah"
+                                                    class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Estimasi
+                                                    Jumlah Order</label>
+                                                <select id="input-jumlah"
+                                                    class="studio-select w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] focus:outline-none transition">
+                                                    <option value="1 - 11 Pcs (Sample / Satuan)">1 – 11 Pcs (Sample /
+                                                        Satuan)</option>
+                                                    <option value="12 - 24 Pcs (Paket Komunitas)" selected>12 – 24 Pcs
+                                                        (Paket Komunitas)</option>
+                                                    <option value="25 - 50 Pcs (Paket Event)">25 – 50 Pcs (Paket Event)
+                                                    </option>
+                                                    <option value="50+ Pcs (Harga Grosir Besar)">50+ Pcs (Harga Grosir
+                                                        Besar)</option>
+                                                </select>
+                                            </div>
                                         </div>
 
                                         <div>
@@ -829,18 +847,18 @@
 
                                         <div>
                                             <label for="input-kebutuhan"
-                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Kebutuhan Saat
-                                                Ini</label>
+                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Kategori
+                                                Pesanan</label>
                                             <select id="input-kebutuhan"
                                                 class="studio-select w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] focus:outline-none transition">
-                                                <option value="Kaos Komunitas / Organisasi">Kaos Komunitas / Organisasi
+                                                <option value="Kaos Komunitas / Organisasi / Kelas">Kaos Komunitas /
+                                                    Organisasi / Kelas</option>
+                                                <option value="Kaos Panitia Event / Acara">Kaos Panitia Event / Acara
                                                 </option>
-                                                <option value="Kaos Event / Kepanitiaan">Kaos Event / Kepanitiaan
-                                                </option>
-                                                <option value="Brand Clothing / Streetwear">Brand Clothing / Streetwear
-                                                </option>
-                                                <option value="Baru Riset / Belajar Dulu">Baru Riset / Belajar Dulu
-                                                </option>
+                                                <option value="Produksi Brand Clothing / Merch">Produksi Brand Clothing
+                                                    / Merch</option>
+                                                <option value="Order Sample Satuan (Rp 65.000)">Order Sample Satuan (Rp
+                                                    65.000)</option>
                                             </select>
                                         </div>
 
@@ -851,11 +869,12 @@
                                                 <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
                                                 <path d="M7 11V7a5 5 0 0 1 9.9-1" />
                                             </svg>
-                                            <span>Kirim &amp; Buka Link Download E-Book</span>
+                                            <span>Buka E-Katalog &amp; Klaim Penawaran</span>
                                         </button>
 
                                         <p class="text-[11px] text-[#6B7280] text-center pt-1">
-                                            100% Gratis • Tanpa spam • Langsung akses file PDF di Google Drive.
+                                            Gratis tanpa komitmen • Langsung akses file E-Katalog Penawaran di Google
+                                            Drive.
                                         </p>
                                     </form>
                                 </div>
@@ -873,21 +892,21 @@
 
                                     <div class="space-y-2">
                                         <span
-                                            class="inline-block px-3 py-1 rounded-full text-[11px] font-semibold bg-[#229A65]/20 text-[#6EE7B7]">
-                                            AKSES E-BOOK TERBUKA
+                                            class="inline-block px-3 py-1 rounded-full text-[11px] font-semibold bg-[#D4A857]/20 text-[#D4A857]">
+                                            PENAWARAN &amp; E-KATALOG TERBUKA
                                         </span>
                                         <h3 class="font-display font-bold text-xl sm:text-2xl text-[#F5F7F6]">
-                                            Halo, <span id="success-user-name" class="text-[#29B373]">Teman
-                                                ELVORN</span>!
+                                            Terima Kasih, <span id="success-user-name"
+                                                class="text-[#29B373]">Kak</span>!
                                         </h3>
                                         <p class="text-xs sm:text-sm text-[#8E9491] leading-relaxed max-w-md mx-auto">
-                                            Terima kasih sudah mengisi data. Klik tombol di bawah untuk mengunduh
-                                            <strong class="text-[#F5F7F6]">Panduan Lengkap Bikin Kaos Komunitas &amp;
-                                                Apparel (PDF)</strong> melalui Google Drive.
+                                            Silakan unduh <strong class="text-[#F5F7F6]">E-Katalog Harga &amp; Penawaran
+                                                Spesial ELVORN (PDF)</strong> di bawah ini, lalu klaim gratis mockup
+                                            atau langsung booking slot produksi.
                                         </p>
                                     </div>
 
-                                    <div class="space-y-3 pt-2">
+                                    <div class="space-y-2.5 pt-2">
                                         <a id="btn-download-gdrive" href="#" target="_blank" rel="noopener noreferrer"
                                             class="w-full py-3.5 px-5 rounded-xl bg-[#229A65] hover:bg-[#29B373] text-white font-semibold text-sm flex items-center justify-center gap-2.5 transition shadow-lg shadow-[#229A65]/25">
                                             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"
@@ -896,7 +915,18 @@
                                                 <polyline points="7 10 12 15 17 10" />
                                                 <line x1="12" y1="15" x2="12" y2="3" />
                                             </svg>
-                                            <span>Unduh E-Book (Google Drive)</span>
+                                            <span>Unduh E-Katalog &amp; Daftar Harga (PDF)</span>
+                                        </a>
+
+                                        <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="w-full py-3 px-5 rounded-xl bg-[#F5F7F6] hover:bg-white text-[#0B0D0C] font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+                                            <span>Lanjut Booking Slot &amp; Hitung Estimasi</span>
+                                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="2.2">
+                                                <line x1="5" y1="12" x2="19" y2="12" />
+                                                <polyline points="12 5 19 12 12 19" />
+                                            </svg>
                                         </a>
 
                                         <a id="btn-wa-consult" href="#" target="_blank" rel="noopener noreferrer"
@@ -906,14 +936,14 @@
                                                 <path
                                                     d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
                                             </svg>
-                                            <span>Konsultasi Desain Gratis via WhatsApp</span>
+                                            <span>Klaim Gratis Mockup &amp; Tanya Promo via WA</span>
                                         </a>
                                     </div>
 
                                     <div class="pt-2 border-t border-[#242927]">
                                         <button type="button" onclick="resetLeadMagnetForm()"
                                             class="text-xs text-[#8E9491] hover:text-[#F5F7F6] underline underline-offset-4 transition">
-                                            Isi ulang form dengan data lain
+                                            Isi ulang data pesanan lain
                                         </button>
                                     </div>
                                 </div>
@@ -953,9 +983,10 @@
                 <div class="md:col-span-3 space-y-3">
                     <h4 class="font-display font-semibold text-sm text-[#F5F7F6]">Navigasi Cepat</h4>
                     <ul class="space-y-2 text-sm text-[#8E9491]">
-                        <li><a href="#profil" class="hover:text-[#F5F7F6] transition">Profil Studio</a></li>
-                        <li><a href="#alur-pemesanan" class="hover:text-[#F5F7F6] transition">Alur Pemesanan</a></li>
-                        <li><a href="#lead-magnet" class="hover:text-[#F5F7F6] transition">Unduh E-Book Gratis</a></li>
+                        <li><a href="#profil" class="hover:text-[#F5F7F6] transition">Kenapa ELVORN</a></li>
+                        <li><a href="#alur-pemesanan" class="hover:text-[#F5F7F6] transition">Cara Order</a></li>
+                        <li><a href="#lead-magnet" class="hover:text-[#F5F7F6] transition">Penawaran &amp; Katalog</a>
+                        </li>
                     </ul>
                 </div>
 
@@ -990,18 +1021,9 @@
     <!-- JAVASCRIPT: CONFIG, TOAST, MOBILE MENU & LEAD MAGNET LOGIC            -->
     <!-- ===================================================================== -->
     <script>
-        // =========================================================================
-        // KONFIGURASI LINK DOWNLOAD E-BOOK & WHATSAPP ADMIN
-        // Ganti link di bawah ini dengan link Google Drive E-Book kamu yang asli!
-        // =========================================================================
         const EBOOK_GDRIVE_LINK = "https://drive.google.com/drive/folders/1GzDBp4mcbkKdIrfg-uoP3qQmI4BOjSB_?usp=drive_link";
         const WHATSAPP_ADMIN = "6283839765045";
 
-        /**
-         * Menampilkan notifikasi toast di pojok kanan atas layar.
-         * @param {string} message - Pesan notifikasi.
-         * @param {'success'|'error'} type - Tipe notifikasi.
-         */
         function showToast(message, type = 'success') {
             const container = document.getElementById('toast-container');
             if (!container) return;
@@ -1031,9 +1053,6 @@
             }, 3400);
         }
 
-        /**
-         * Smooth scroll menuju section Lead Magnet dan memberikan efek highlight singkat.
-         */
         function scrollToLeadMagnet() {
             const section = document.getElementById('lead-magnet');
             const card = document.getElementById('lead-magnet-card');
@@ -1042,15 +1061,11 @@
             }
             if (card) {
                 card.classList.remove('highlight-pulse');
-                // Memicu reflow agar animasi bisa diputar ulang
                 void card.offsetWidth;
                 card.classList.add('highlight-pulse');
             }
         }
 
-        /**
-         * Toggle menu navigasi mobile.
-         */
         function toggleMobileMenu() {
             const menu = document.getElementById('mobile-menu');
             const iconOpen = document.getElementById('icon-menu-open');
@@ -1065,9 +1080,6 @@
             }
         }
 
-        /**
-         * Menutup menu navigasi mobile.
-         */
         function closeMobileMenu() {
             const menu = document.getElementById('mobile-menu');
             const iconOpen = document.getElementById('icon-menu-open');
@@ -1077,53 +1089,43 @@
             if (iconClose) iconClose.classList.add('hidden');
         }
 
-        /**
-         * Menangani submit form Lead Magnet, membuka akses Google Drive,
-         * dan menyiapkan tombol konsultasi WhatsApp otomatis.
-         */
         function handleLeadMagnetSubmit(event) {
             event.preventDefault();
 
             try {
                 const nama = document.getElementById('input-nama').value.trim();
                 const wa = document.getElementById('input-wa').value.trim();
+                const jumlah = document.getElementById('input-jumlah').value;
                 const email = document.getElementById('input-email').value.trim();
                 const kebutuhan = document.getElementById('input-kebutuhan').value;
 
                 if (!nama || !wa || !email) {
-                    showToast('Mohon lengkapi nama, nomor WhatsApp, dan email kamu.', 'error');
+                    showToast('Mohon lengkapi nama pemesan, WhatsApp, dan email.', 'error');
                     return;
                 }
 
-                // Update nama sapaan pada kartu sukses
                 const nameDisplay = document.getElementById('success-user-name');
                 if (nameDisplay) nameDisplay.textContent = nama;
 
-                // Pasang link Google Drive pada tombol download
                 const downloadBtn = document.getElementById('btn-download-gdrive');
                 if (downloadBtn) downloadBtn.href = EBOOK_GDRIVE_LINK;
 
-                // Siapkan pesan WhatsApp konsultasi otomatis
-                const waMessage = `Halo Admin ELVORN, saya ${nama} baru saja mengunduh E-Book Panduan Produksi Kaos.\n\nData saya:\n• Kebutuhan: ${kebutuhan}\n• Email: ${email}\n• No. WA: ${wa}\n\nSaya ingin konsultasi desain & estimasi produksi kaos.`;
+                const waMessage = `Halo Admin ELVORN, saya ${nama} sudah klaim E-Katalog & Penawaran Spesial Pelanggan.\n\nDetail Rencana Pesanan:\n• Kategori: ${kebutuhan}\n• Estimasi Jumlah: ${jumlah}\n• Email: ${email}\n• No. WA: ${wa}\n\nSaya mau klaim gratis mockup desain & tanya penawaran harganya ya.`;
                 const waBtn = document.getElementById('btn-wa-consult');
                 if (waBtn) {
                     waBtn.href = `https://wa.me/${WHATSAPP_ADMIN}?text=${encodeURIComponent(waMessage)}`;
                 }
 
-                // Transisi dari Form View ke Success Unlock Card
                 document.getElementById('ebook-form-view').classList.add('hidden');
                 document.getElementById('ebook-success-view').classList.remove('hidden');
 
-                showToast('Akses terbuka! Silakan unduh E-Book panduan kamu.');
+                showToast('Penawaran terbuka! Silakan unduh E-Katalog Harga.');
             } catch (err) {
-                console.error('Gagal memproses form E-Book:', err);
-                showToast('Terjadi kesalahan saat membuka akses. Silakan coba lagi.', 'error');
+                console.error('Gagal memproses form E-Katalog:', err);
+                showToast('Terjadi kesalahan saat membuka penawaran. Silakan coba lagi.', 'error');
             }
         }
 
-        /**
-         * Mengembalikan tampilan Success Unlock Card ke Form awal.
-         */
         function resetLeadMagnetForm() {
             const form = document.getElementById('lead-magnet-form');
             if (form) form.reset();
