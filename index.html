@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ELVORN — E-Katalog &amp; Penawaran Spesial Pelanggan</title>
+    <title>SablonHub — Penawaran Spesial &amp; Katalog Produksi Kaos Studio Terverifikasi</title>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -16,7 +16,7 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- Tailwind Custom Theme Matching ELVORN Dark Studio -->
+    <!-- Tailwind Custom Theme Matching SablonHub Dark Studio -->
     <script>
         tailwind.config = {
             darkMode: 'class',
@@ -162,25 +162,27 @@
     <!-- ===================================================================== -->
     <header class="w-full border-b border-[#1E2321] bg-[#0B0D0C]/90 backdrop-blur-md sticky top-0 z-40">
         <div class="max-w-[1240px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-            <!-- Brand Logo -->
+            <!-- Brand Logo SablonHub -->
             <a href="#top" class="flex items-center gap-2.5 select-none focus:outline-none">
-                <svg class="h-7 w-auto" viewBox="0 0 88 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <ellipse cx="44" cy="22" rx="39" ry="12" transform="rotate(-18 44 22)" stroke="#F5F7F6"
-                        stroke-width="2.2" />
-                    <path d="M24 27L34 12H56L52 17H38L35.5 21H48L45 25.5H32.5L29.5 30H47L44 35H20L24 27Z"
-                        fill="#F5F7F6" />
-                    <path d="M53 14L65 14L51 33H44L53 14Z" fill="#F5F7F6" />
-                </svg>
-                <span class="font-display font-semibold tracking-[0.14em] text-[#F5F7F6] text-lg">ELVORN</span>
+                <div class="w-8 h-8 rounded-lg bg-[#229A65]/15 border border-[#29B373]/40 flex items-center justify-center text-[#29B373]">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="3" />
+                        <path d="M7 9h10" />
+                        <path d="M8 14h8" />
+                        <path d="M12 9v8" />
+                    </svg>
+                </div>
+                <span class="font-display font-bold tracking-tight text-[#F5F7F6] text-lg">
+                    Sablon<span class="text-[#29B373]">Hub</span>
+                </span>
             </a>
 
             <!-- Desktop Navigation Links -->
             <nav class="hidden md:flex items-center gap-7 text-sm">
-                <a href="#profil" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Kenapa ELVORN</a>
-                <a href="#alur-pemesanan" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Cara
-                    Order</a>
-                <a href="#lead-magnet" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Penawaran
-                    &amp; Katalog</a>
+                <a href="#penawaran" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Promo &amp; Keunggulan</a>
+                <a href="#lead-magnet" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Klaim Penawaran</a>
+                <a href="#panduan" class="text-[#8E9491] hover:text-[#F5F7F6] transition font-medium">Panduan Order</a>
             </nav>
 
             <!-- Desktop CTA & Mobile Menu Button -->
@@ -192,7 +194,7 @@
                         <polyline points="7 10 12 15 17 10" />
                         <line x1="12" y1="15" x2="12" y2="3" />
                     </svg>
-                    <span>Klaim Penawaran &amp; Katalog</span>
+                    <span>Klaim Penawaran Spesial</span>
                 </button>
 
                 <!-- Mobile Menu Toggle -->
@@ -216,15 +218,12 @@
         <!-- Mobile Dropdown Menu -->
         <div id="mobile-menu"
             class="hidden md:hidden border-t border-[#1E2321] bg-[#0D100F] px-5 py-4 space-y-2.5 fade-in">
-            <a href="#profil" onclick="closeMobileMenu()"
-                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Kenapa
-                ELVORN</a>
-            <a href="#alur-pemesanan" onclick="closeMobileMenu()"
-                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Cara
-                Order</a>
+            <a href="#penawaran" onclick="closeMobileMenu()"
+                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Promo &amp; Keunggulan</a>
             <a href="#lead-magnet" onclick="closeMobileMenu()"
-                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Penawaran
-                &amp; Katalog</a>
+                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Klaim Penawaran</a>
+            <a href="#panduan" onclick="closeMobileMenu()"
+                class="block py-2 px-3 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#161A18] hover:text-white transition">Panduan Order</a>
             <button type="button" onclick="closeMobileMenu(); scrollToLeadMagnet();"
                 class="w-full mt-2 py-2.5 px-4 rounded-xl bg-[#229A65] hover:bg-[#29B373] text-white text-sm font-semibold transition flex items-center justify-center gap-2">
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -232,14 +231,14 @@
                     <polyline points="7 10 12 15 17 10" />
                     <line x1="12" y1="15" x2="12" y2="3" />
                 </svg>
-                <span>Klaim Penawaran &amp; Katalog</span>
+                <span>Klaim Penawaran Spesial</span>
             </button>
         </div>
     </header>
 
     <main id="top" class="flex-1">
         <!-- =================================================================== -->
-        <!-- 2. HERO SECTION (CUSTOMER OFFER & E-CATALOG HOOK)                   -->
+        <!-- 2. HERO SECTION (OFFER-FIRST MARKETPLACE HOOK)                      -->
         <!-- =================================================================== -->
         <section class="relative overflow-hidden border-b border-[#1E2321]">
             <div class="max-w-[1240px] mx-auto px-5 sm:px-8 py-12 sm:py-16 lg:py-20">
@@ -249,21 +248,17 @@
                         <div
                             class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#161A18] border border-[#2F3633] text-xs font-medium text-[#D1D5DB]">
                             <span class="w-2 h-2 rounded-full bg-[#D4A857]"></span>
-                            <span>Penawaran Eksklusif Calon Pelanggan ELVORN</span>
+                            <span>Penawaran Eksklusif Pemesanan Kaos di SablonHub</span>
                         </div>
 
                         <h1
-                            class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[50px] text-[#F5F7F6] leading-[1.13] tracking-tight">
-                            Penawaran Spesial Produksi Kaos: <span class="text-[#29B373]">Katalog Harga, Gratis Mockup
-                                &amp; Slot Prioritas.</span>
+                            class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[48px] text-[#F5F7F6] leading-[1.13] tracking-tight">
+                            Penawaran Spesial Produksi Kaos: <span class="text-[#29B373]">Katalog Harga Studio Mitra, Voucher Promo &amp; Slot Terkunci.</span>
                         </h1>
 
                         <p class="text-sm sm:text-base text-[#8E9491] leading-relaxed max-w-2xl">
-                            Rencana bikin kaos komunitas, panitia event, atau brand clothing? Dapatkan akses <strong
-                                class="text-[#F5F7F6] font-semibold">E-Katalog Penawaran Resmi ELVORN</strong> berisi
-                            daftar harga grosir <strong class="text-[#D1D5DB] font-medium">Cotton Combed 30s &amp;
-                                24s</strong>, bonus gratis mockup desain sebelum produksi, serta promo potongan harga
-                            khusus pemesanan bulan ini.
+                            Mau bikin kaos komunitas, event, atau brand clothing tanpa takut jadwal molor? Klaim <strong
+                                class="text-[#F5F7F6] font-semibold">Paket Penawaran &amp; E-Katalog SablonHub</strong> berisi daftar harga bahan kaos &amp; jenis tinta dari <strong class="text-[#D1D5DB] font-medium">studio sablon terverifikasi</strong>, promo potongan harga, serta bonus panduan order di halaman akhir.
                         </p>
 
                         <!-- Primary & Secondary CTAs -->
@@ -276,13 +271,13 @@
                                     <polyline points="7 10 12 15 17 10" />
                                     <line x1="12" y1="15" x2="12" y2="3" />
                                 </svg>
-                                <span>Dapatkan Penawaran &amp; E-Katalog</span>
+                                <span>Klaim Penawaran &amp; E-Katalog</span>
                             </button>
 
                             <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank"
                                 rel="noopener noreferrer"
                                 class="px-6 py-3.5 rounded-xl border border-[#2F3633] hover:border-[#F5F7F6] bg-[#131615] text-[#F5F7F6] font-medium text-sm transition">
-                                Cek Slot Kalender Produksi
+                                Jelajahi Studio Terverifikasi
                             </a>
                         </div>
 
@@ -294,15 +289,13 @@
                                     class="w-8 h-8 rounded-lg bg-[#229A65]/15 text-[#29B373] flex items-center justify-center shrink-0">
                                     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                         stroke-width="2">
-                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-                                        <line x1="16" y1="2" x2="16" y2="6" />
-                                        <line x1="8" y1="2" x2="8" y2="6" />
-                                        <line x1="3" y1="10" x2="21" y2="10" />
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                        <polyline points="22 4 12 14.01 9 11.01" />
                                     </svg>
                                 </span>
                                 <div class="leading-tight">
-                                    <p class="text-xs font-bold text-[#F5F7F6]">100 Pcs/Hari</p>
-                                    <p class="text-[11px] text-[#8E9491] mt-0.5">Kuota Terkontrol</p>
+                                    <p class="text-xs font-bold text-[#F5F7F6]">Studio Approved</p>
+                                    <p class="text-[11px] text-[#8E9491] mt-0.5">Terverifikasi Pusat</p>
                                 </div>
                             </div>
 
@@ -317,8 +310,8 @@
                                     </svg>
                                 </span>
                                 <div class="leading-tight">
-                                    <p class="text-xs font-bold text-[#F5F7F6]">DP Ringan 50%</p>
-                                    <p class="text-[11px] text-[#8E9491] mt-0.5">Langsung Kunci Slot</p>
+                                    <p class="text-xs font-bold text-[#F5F7F6]">DP 50% Kunci Slot</p>
+                                    <p class="text-[11px] text-[#8E9491] mt-0.5">Kuota Kalender Real-Time</p>
                                 </div>
                             </div>
 
@@ -332,14 +325,14 @@
                                     </svg>
                                 </span>
                                 <div class="leading-tight">
-                                    <p class="text-xs font-bold text-[#F5F7F6]">Gratis Mockup</p>
-                                    <p class="text-[11px] text-[#8E9491] mt-0.5">Preview Sebelum Cetak</p>
+                                    <p class="text-xs font-bold text-[#F5F7F6]">Live Tracking</p>
+                                    <p class="text-[11px] text-[#8E9491] mt-0.5">Antrean hingga QC</p>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Right Column: 3D E-Book Mockup Showcase Card -->
+                    <!-- Right Column: 3D Offer & Catalog Showcase Card -->
                     <div class="lg:col-span-5">
                         <div
                             class="studio-glow-bg border border-[#242927] rounded-3xl p-6 sm:p-8 relative overflow-hidden flex flex-col items-center justify-center min-h-[420px]">
@@ -347,12 +340,12 @@
                             <div class="w-full flex items-center justify-between mb-6 relative z-10">
                                 <span
                                     class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#D4A857] text-[#1A1408] text-[11px] font-bold tracking-wide shadow">
-                                    PENAWARAN SPESIAL • PDF
+                                    PAKET PENAWARAN • PDF
                                 </span>
-                                <span class="text-[11px] text-[#8E9491] font-medium">E-Katalog 2026</span>
+                                <span class="text-[11px] text-[#8E9491] font-medium">Edisi Mitra 2026</span>
                             </div>
 
-                            <!-- 3D Styled E-Book Cover -->
+                            <!-- 3D Styled Offer Booklet Cover -->
                             <div class="ebook-perspective py-2 relative z-10 cursor-pointer"
                                 onclick="scrollToLeadMagnet()">
                                 <div
@@ -369,21 +362,13 @@
                                     <!-- Cover Header -->
                                     <div class="pl-3 flex items-center justify-between relative z-10">
                                         <div class="flex items-center gap-1.5">
-                                            <svg class="h-4 w-auto" viewBox="0 0 88 44" fill="none"
-                                                xmlns="http://www.w3.org/2000/svg">
-                                                <ellipse cx="44" cy="22" rx="39" ry="12" transform="rotate(-18 44 22)"
-                                                    stroke="#F5F7F6" stroke-width="2.5" />
-                                                <path
-                                                    d="M24 27L34 12H56L52 17H38L35.5 21H48L45 25.5H32.5L29.5 30H47L44 35H20L24 27Z"
-                                                    fill="#F5F7F6" />
-                                                <path d="M53 14L65 14L51 33H44L53 14Z" fill="#F5F7F6" />
-                                            </svg>
+                                            <span class="w-2.5 h-2.5 rounded-sm bg-[#29B373]"></span>
                                             <span
-                                                class="font-display font-bold text-[10px] tracking-[0.18em] text-[#F5F7F6]">ELVORN</span>
+                                                class="font-display font-bold text-[11px] tracking-[0.12em] text-[#F5F7F6]">SABLONHUB</span>
                                         </div>
                                         <span
                                             class="text-[9px] font-semibold px-2 py-0.5 rounded bg-[#D4A857]/20 text-[#D4A857] border border-[#D4A857]/40">
-                                            SPECIAL OFFER
+                                            PROMO &amp; KATALOG
                                         </span>
                                     </div>
 
@@ -396,10 +381,13 @@
                                                 fill="#161C19" stroke="#29B373" stroke-width="2.5" />
                                             <path d="M72 35 C81 46, 119 46, 128 35" stroke="#8E9491" stroke-width="2"
                                                 fill="none" />
-                                            <text x="100" y="106" text-anchor="middle" fill="#F5F7F6"
-                                                font-family="Plus Jakarta Sans, sans-serif" font-weight="700"
-                                                font-size="13" letter-spacing="2">ELVORN</text>
-                                            <line x1="78" y1="120" x2="122" y2="120" stroke="#D4A857" stroke-width="2"
+                                            <text x="100" y="103" text-anchor="middle" fill="#F5F7F6"
+                                                font-family="Plus Jakarta Sans, sans-serif" font-weight="800"
+                                                font-size="11.5" letter-spacing="1.5">SABLONHUB</text>
+                                            <text x="100" y="118" text-anchor="middle" fill="#29B373"
+                                                font-family="Inter, sans-serif" font-weight="600"
+                                                font-size="8" letter-spacing="1">VERIFIED STUDIO</text>
+                                            <line x1="76" y1="128" x2="124" y2="128" stroke="#D4A857" stroke-width="2"
                                                 stroke-linecap="round" />
                                         </svg>
                                     </div>
@@ -409,10 +397,10 @@
                                         <div class="w-8 h-0.5 bg-[#D4A857] rounded-full"></div>
                                         <h2
                                             class="font-display font-extrabold text-[15px] sm:text-base leading-snug text-[#F5F7F6] tracking-tight">
-                                            PENAWARAN SPESIAL &amp; E-KATALOG PELANGGAN
+                                            PENAWARAN SPESIAL &amp; E-KATALOG MITRA
                                         </h2>
                                         <p class="text-[10px] text-[#8E9491] leading-relaxed">
-                                            Daftar Harga Paket, Promo Produksi, Size Chart &amp; Bonus Mockup Desain.
+                                            Daftar Harga Bahan &amp; Tinta, Voucher Promo Order + Panduan Booking di Halaman Akhir.
                                         </p>
                                     </div>
                                 </div>
@@ -420,7 +408,7 @@
 
                             <!-- Caption Below Mockup -->
                             <p class="text-xs text-[#A3A9A6] text-center mt-6 relative z-10">
-                                Isi data rencana pesanan di bawah untuk membuka E-Katalog &amp; Promo Pelanggan.
+                                Isi form di bawah untuk membuka Penawaran Harga &amp; Voucher Promo SablonHub.
                             </p>
                         </div>
                     </div>
@@ -429,19 +417,17 @@
         </section>
 
         <!-- =================================================================== -->
-        <!-- 3. PROFIL & KEUNGGULAN ELVORN (#profil)                             -->
+        <!-- 3. PROMO & KEUNGGULAN PLATFORM SABLONHUB (#penawaran)               -->
         <!-- =================================================================== -->
-        <section id="profil" class="py-16 sm:py-20 border-b border-[#1E2321]">
+        <section id="penawaran" class="py-16 sm:py-20 border-b border-[#1E2321]">
             <div class="max-w-[1240px] mx-auto px-5 sm:px-8">
                 <div class="max-w-2xl mb-10">
-                    <span class="text-xs font-semibold uppercase tracking-widest text-[#29B373]">Benefit
-                        Pelanggan</span>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-[#29B373]">Penawaran &amp; Jaminan Platform</span>
                     <h2 class="font-display font-bold text-2xl sm:text-4xl text-[#F5F7F6] mt-2 leading-tight">
-                        Keuntungan Produksi Kaos Langsung di Studio ELVORN
+                        Kenapa Order Kaos Lewat SablonHub Lebih Aman &amp; Hemat?
                     </h2>
                     <p class="text-sm sm:text-base text-[#8E9491] mt-3 leading-relaxed">
-                        Kami memberikan penawaran kualitas standar distro dengan sistem jadwal transparan agar pesanan
-                        acara atau brand kamu aman tepat waktu.
+                        Kami mempertemukan kamu langsung dengan studio sablon terkurasi lengkap dengan kalender kapasitas produksi harian dan pelacakan real-time.
                     </p>
                 </div>
 
@@ -453,14 +439,13 @@
                         <div
                             class="w-11 h-11 rounded-xl bg-[#1C201E] border border-[#2F3633] group-hover:border-[#29B373]/50 flex items-center justify-center text-[#29B373] mb-5 transition">
                             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path
-                                    d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                <polyline points="9 12 11 14 15 10" />
                             </svg>
                         </div>
-                        <h3 class="font-display font-semibold text-lg text-[#F5F7F6] mb-2">Bahan Standar Distro</h3>
+                        <h3 class="font-display font-semibold text-lg text-[#F5F7F6] mb-2">Studio Mitra Terverifikasi</h3>
                         <p class="text-xs sm:text-sm text-[#8E9491] leading-relaxed">
-                            Pilihan <strong class="text-[#D1D5DB] font-medium">Cotton Combed 30s &amp; 24s</strong> 100%
-                            katun murni yang adem, menyerap keringat, dan nyaman dipakai seharian.
+                            Hanya studio yang lolos peninjauan <strong class="text-[#D1D5DB] font-medium">Super Admin (Approved)</strong> dengan portofolio asli &amp; kontak admin aktif yang tampil di marketplace.
                         </p>
                     </div>
 
@@ -470,24 +455,21 @@
                         <div
                             class="w-11 h-11 rounded-xl bg-[#1C201E] border border-[#2F3633] group-hover:border-[#29B373]/50 flex items-center justify-center text-[#29B373] mb-5 transition">
                             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <polygon points="12 2 2 7 12 12 22 7 12 2" />
-                                <polyline points="2 17 12 22 22 17" />
-                                <polyline points="2 12 12 17 22 12" />
+                                <path
+                                    d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
                             </svg>
                         </div>
-                        <h3 class="font-display font-semibold text-lg text-[#F5F7F6] mb-2">Sablon DTF &amp; Plastisol
-                            Presisi</h3>
+                        <h3 class="font-display font-semibold text-lg text-[#F5F7F6] mb-2">Katalog Bahan &amp; Tinta Jelas</h3>
                         <p class="text-xs sm:text-sm text-[#8E9491] leading-relaxed">
-                            Warna tajam, detail desain rapi, serta proses curing terstandar agar hasil sablon awet dan
-                            tidak mudah retak saat dicuci.
+                            Cek langsung <strong class="text-[#D1D5DB] font-medium">daftar harga bahan kaos &amp; jenis tinta sablon</strong> masing-masing studio sebelum checkout tanpa biaya tersembunyi.
                         </p>
                     </div>
 
                     <!-- Card 3 -->
                     <div
-                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/50 rounded-2xl p-6 transition group">
+                        class="bg-[#131615] border border-[#242927] hover:border-[#D4A857]/50 rounded-2xl p-6 transition group">
                         <div
-                            class="w-11 h-11 rounded-xl bg-[#1C201E] border border-[#2F3633] group-hover:border-[#29B373]/50 flex items-center justify-center text-[#29B373] mb-5 transition">
+                            class="w-11 h-11 rounded-xl bg-[#1C201E] border border-[#2F3633] group-hover:border-[#D4A857]/50 flex items-center justify-center text-[#D4A857] mb-5 transition">
                             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
                                 <line x1="16" y1="2" x2="16" y2="6" />
@@ -496,29 +478,24 @@
                                 <path d="M9 16l2 2 4-4" />
                             </svg>
                         </div>
-                        <h3 class="font-display font-semibold text-lg text-[#F5F7F6] mb-2">Sistem Kuota Kalender</h3>
+                        <h3 class="font-display font-semibold text-lg text-[#F5F7F6] mb-2">Kuota Kalender Terkunci</h3>
                         <p class="text-xs sm:text-sm text-[#8E9491] leading-relaxed">
-                            Jadwal produksi terbuka dengan batas kuota harian. Begitu DP terverifikasi, slot kamu
-                            langsung terkunci agar tepat waktu.
+                            Pilih tanggal produksi dengan kuota tersedia. Begitu <strong class="text-[#D1D5DB] font-medium">DP 50% diverifikasi</strong> studio, jadwal pengerjaanmu langsung terkunci resmi.
                         </p>
                     </div>
 
                     <!-- Card 4 -->
                     <div
-                        class="bg-[#131615] border border-[#242927] hover:border-[#D4A857]/50 rounded-2xl p-6 transition group">
+                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/50 rounded-2xl p-6 transition group">
                         <div
-                            class="w-11 h-11 rounded-xl bg-[#1C201E] border border-[#2F3633] group-hover:border-[#D4A857]/50 flex items-center justify-center text-[#D4A857] mb-5 transition">
+                            class="w-11 h-11 rounded-xl bg-[#1C201E] border border-[#2F3633] group-hover:border-[#29B373]/50 flex items-center justify-center text-[#29B373] mb-5 transition">
                             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="12" cy="12" r="10" />
-                                <polyline points="12 6 12 12 16 14" />
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
                             </svg>
                         </div>
-                        <h3 class="font-display font-semibold text-lg text-[#F5F7F6] mb-2">Fleksibel untuk Semua Skala
-                        </h3>
+                        <h3 class="font-display font-semibold text-lg text-[#F5F7F6] mb-2">Live Tracking Dashboard</h3>
                         <p class="text-xs sm:text-sm text-[#8E9491] leading-relaxed">
-                            Bisa mulai dari <strong class="text-[#D1D5DB] font-medium">Sample Satuan 1 Pcs (Rp
-                                65.000)</strong>, Pre-Order Komunitas, hingga layanan prioritas <strong
-                                class="text-[#D1D5DB] font-medium">Express 3 Hari</strong>.
+                            Pantau status pesanan dari <strong class="text-[#D1D5DB] font-medium">Antrean &rarr; Setting Film &rarr; Sablon &rarr; Finishing &amp; QC &rarr; Selesai</strong> langsung di akunmu.
                         </p>
                     </div>
                 </div>
@@ -526,172 +503,9 @@
         </section>
 
         <!-- =================================================================== -->
-        <!-- 4. PENJELASAN ALUR PEMESANAN (#alur-pemesanan)                      -->
+        <!-- 4. LEAD MAGNET SECTION — PENAWARAN SPESIAL SABLONHUB (#lead-magnet) -->
         <!-- =================================================================== -->
-        <section id="alur-pemesanan" class="py-16 sm:py-20 border-b border-[#1E2321] bg-[#0D100F]">
-            <div class="max-w-[1240px] mx-auto px-5 sm:px-8">
-                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
-                    <div class="max-w-2xl">
-                        <span class="text-xs font-semibold uppercase tracking-widest text-[#29B373]">Alur
-                            Pemesanan</span>
-                        <h2 class="font-display font-bold text-2xl sm:text-4xl text-[#F5F7F6] mt-2 leading-tight">
-                            5 Langkah Mudah Pesan Kaos di ELVORN
-                        </h2>
-                        <p class="text-sm sm:text-base text-[#8E9491] mt-3 leading-relaxed">
-                            Dari cek slot kalender sampai kaos siap dipakai, seluruh prosesnya transparan dan
-                            terdokumentasi rapi.
-                        </p>
-                    </div>
-                    <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#161A18] border border-[#2F3633] hover:border-[#29B373] text-xs sm:text-sm font-semibold text-[#F5F7F6] transition self-start md:self-auto">
-                        <span>Buka Aplikasi Booking</span>
-                        <svg class="w-4 h-4 text-[#29B373]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.2">
-                            <line x1="5" y1="12" x2="19" y2="12" />
-                            <polyline points="12 5 19 12 12 19" />
-                        </svg>
-                    </a>
-                </div>
-
-                <!-- 5-Step Flow Grid -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 relative">
-                    <!-- Step 1 -->
-                    <div
-                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span
-                                    class="w-9 h-9 rounded-xl bg-[#229A65]/15 border border-[#29B373]/40 text-[#29B373] font-display font-bold text-sm flex items-center justify-center">
-                                    01
-                                </span>
-                                <span class="text-[11px] font-medium text-[#5C6360]">Langkah 1</span>
-                            </div>
-                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
-                                Cek Jadwal &amp; Estimasi Otomatis
-                            </h3>
-                            <p class="text-xs text-[#8E9491] leading-relaxed">
-                                Pilih tanggal hijau yang tersedia di kalender produksi &amp; hitung estimasi biaya
-                                secara instan lewat kalkulator.
-                            </p>
-                        </div>
-                        <div
-                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#29B373] font-medium">
-                            <span class="w-1.5 h-1.5 rounded-full bg-[#29B373]"></span>
-                            Slot Tersedia Real-Time
-                        </div>
-                    </div>
-
-                    <!-- Step 2 -->
-                    <div
-                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span
-                                    class="w-9 h-9 rounded-xl bg-[#229A65]/15 border border-[#29B373]/40 text-[#29B373] font-display font-bold text-sm flex items-center justify-center">
-                                    02
-                                </span>
-                                <span class="text-[11px] font-medium text-[#5C6360]">Langkah 2</span>
-                            </div>
-                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
-                                Tentukan Spesifikasi &amp; Desain
-                            </h3>
-                            <p class="text-xs text-[#8E9491] leading-relaxed">
-                                Pilih bahan (Combed 30s/24s), jenis sablon (DTF/Plastisol), rincian ukuran (S–XL), dan
-                                unggah file desain (.PNG/.CDR/.PDF).
-                            </p>
-                        </div>
-                        <div
-                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#8E9491] font-medium">
-                            <span class="w-1.5 h-1.5 rounded-full bg-[#8E9491]"></span>
-                            Bisa Konsultasi Desain Dulu
-                        </div>
-                    </div>
-
-                    <!-- Step 3 -->
-                    <div
-                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span
-                                    class="w-9 h-9 rounded-xl bg-[#D4A857]/15 border border-[#D4A857]/40 text-[#D4A857] font-display font-bold text-sm flex items-center justify-center">
-                                    03
-                                </span>
-                                <span class="text-[11px] font-medium text-[#5C6360]">Langkah 3</span>
-                            </div>
-                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
-                                Konfirmasi &amp; Pembayaran DP 50%
-                            </h3>
-                            <p class="text-xs text-[#8E9491] leading-relaxed">
-                                Sistem membuat invoice otomatis dan format pesan WhatsApp. Transfer DP 50% untuk
-                                mengunci slot produksi kamu.
-                            </p>
-                        </div>
-                        <div
-                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#D4A857] font-medium">
-                            <span class="w-1.5 h-1.5 rounded-full bg-[#D4A857]"></span>
-                            Invoice &amp; Format WA Otomatis
-                        </div>
-                    </div>
-
-                    <!-- Step 4 -->
-                    <div
-                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span
-                                    class="w-9 h-9 rounded-xl bg-[#229A65]/15 border border-[#29B373]/40 text-[#29B373] font-display font-bold text-sm flex items-center justify-center">
-                                    04
-                                </span>
-                                <span class="text-[11px] font-medium text-[#5C6360]">Langkah 4</span>
-                            </div>
-                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
-                                Pantau Progres Real-Time
-                            </h3>
-                            <p class="text-xs text-[#8E9491] leading-relaxed">
-                                Lacak status pesanan langsung dari dashboard (Antrean &rarr; Setting Film &rarr; Sablon
-                                &rarr; Finishing).
-                            </p>
-                        </div>
-                        <div
-                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#29B373] font-medium">
-                            <span class="w-1.5 h-1.5 rounded-full bg-[#29B373]"></span>
-                            Update Langsung dari Studio
-                        </div>
-                    </div>
-
-                    <!-- Step 5 -->
-                    <div
-                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span
-                                    class="w-9 h-9 rounded-xl bg-[#229A65] text-white font-display font-bold text-sm flex items-center justify-center shadow">
-                                    05
-                                </span>
-                                <span class="text-[11px] font-medium text-[#5C6360]">Langkah 5</span>
-                            </div>
-                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
-                                Pelunasan &amp; Pengiriman
-                            </h3>
-                            <p class="text-xs text-[#8E9491] leading-relaxed">
-                                Verifikasi sisa pelunasan 50%, kaos dikemas rapi dengan quality control ketat, lalu siap
-                                dikirim atau diambil.
-                            </p>
-                        </div>
-                        <div
-                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#F5F7F6] font-medium">
-                            <span class="w-1.5 h-1.5 rounded-full bg-[#F5F7F6]"></span>
-                            Lunas &amp; Siap Pakai
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =================================================================== -->
-        <!-- 5. LEAD MAGNET SECTION — PENAWARAN SPESIAL PELANGGAN (#lead-magnet) -->
-        <!-- =================================================================== -->
-        <section id="lead-magnet" class="py-16 sm:py-24 relative">
+        <section id="lead-magnet" class="py-16 sm:py-24 border-b border-[#1E2321] relative">
             <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
                 <div id="lead-magnet-card"
                     class="bg-[#131615] border border-[#29B373]/45 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-2xl relative overflow-hidden">
@@ -704,7 +518,7 @@
                     </div>
 
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
-                        <!-- Left Column: Customer Offer Value Proposition -->
+                        <!-- Left Column: Offer Value Proposition -->
                         <div class="lg:col-span-6 space-y-6">
                             <div
                                 class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#D4A857]/20 border border-[#D4A857]/40 text-xs font-semibold text-[#D4A857]">
@@ -716,19 +530,18 @@
                                     <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
                                     <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
                                 </svg>
-                                <span>PENAWARAN KHUSUS PELANGGAN BARU</span>
+                                <span>PENAWARAN KHUSUS PELANGGAN SABLONHUB</span>
                             </div>
 
                             <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-[#F5F7F6] leading-tight">
-                                E-Katalog Harga &amp; Penawaran Produksi Kaos ELVORN
+                                Klaim Penawaran Harga &amp; E-Katalog Studio Mitra SablonHub
                             </h2>
 
                             <p class="text-sm text-[#8E9491] leading-relaxed">
-                                Klaim penawaran eksklusif ini sebelum kamu melakukan pemesanan di ELVORN untuk
-                                mendapatkan rincian paket harga terbaik &amp; bonus produksi:
+                                Dapatkan paket penawaran spesial sebelum kamu checkout di studio pilihanmu:
                             </p>
 
-                            <!-- Checklist Penawaran Pelanggan -->
+                            <!-- Checklist Penawaran -->
                             <ul class="space-y-3.5 pt-1">
                                 <li class="flex items-start gap-3">
                                     <span
@@ -739,9 +552,7 @@
                                         </svg>
                                     </span>
                                     <span class="text-sm text-[#D1D5DB]"><strong
-                                            class="text-[#F5F7F6] font-semibold">Price List Paket Komunitas, Event &amp;
-                                            Brand</strong> (mulai dari 12 pcs hingga 100+ pcs dengan harga bertingkat
-                                        lebih hemat)</span>
+                                            class="text-[#F5F7F6] font-semibold">Voucher Potongan Harga &amp; Tarif Paket Grosir</strong> untuk order komunitas, kepanitiaan event, maupun brand clothing (12–100+ pcs)</span>
                                 </li>
 
                                 <li class="flex items-start gap-3">
@@ -753,8 +564,7 @@
                                         </svg>
                                     </span>
                                     <span class="text-sm text-[#D1D5DB]"><strong
-                                            class="text-[#F5F7F6] font-semibold">Bonus Gratis Mockup Digital &amp; Cek
-                                            File Desain</strong> dari tim desainer ELVORN sebelum naik cetak</span>
+                                            class="text-[#F5F7F6] font-semibold">E-Katalog Perbandingan Bahan Kaos &amp; Jenis Tinta</strong> lengkap dengan rekomendasi spesifikasi paling hemat sesuai budget</span>
                                 </li>
 
                                 <li class="flex items-start gap-3">
@@ -766,45 +576,39 @@
                                         </svg>
                                     </span>
                                     <span class="text-sm text-[#D1D5DB]"><strong
-                                            class="text-[#F5F7F6] font-semibold">Katalog Warna Kain &amp; Size Chart
-                                            Resmi (S–XXL)</strong> untuk memudahkan pendataan anggota tim kamu</span>
+                                            class="text-[#F5F7F6] font-semibold">Bonus Gratis Mockup Digital &amp; Pengecekan Desain</strong> sebelum kamu mengunci tanggal produksi lewat DP 50%</span>
                                 </li>
 
                                 <li class="flex items-start gap-3">
                                     <span
-                                        class="w-5 h-5 rounded-full bg-[#229A65]/20 text-[#29B373] flex items-center justify-center shrink-0 mt-0.5">
+                                        class="w-5 h-5 rounded-full bg-[#D4A857]/20 text-[#D4A857] flex items-center justify-center shrink-0 mt-0.5">
                                         <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                             stroke-width="3">
                                             <polyline points="20 6 9 17 4 12" />
                                         </svg>
                                     </span>
                                     <span class="text-sm text-[#D1D5DB]"><strong
-                                            class="text-[#F5F7F6] font-semibold">Penawaran Sample Satuan (Rp
-                                            65.000)</strong> bagi yang ingin cek kualitas bahan &amp; sablon sebelum
-                                        order massal</span>
+                                            class="text-[#F5F7F6] font-semibold">Bonus Halaman Akhir: Panduan Singkat Order &amp; Checklist File Siap Cetak</strong> agar proses produksi mulus tanpa revisi</span>
                                 </li>
                             </ul>
                         </div>
 
-                        <!-- Right Column: Interactive Customer Offer Form / Success Unlock Card -->
+                        <!-- Right Column: Interactive Offer Form / Success Unlock Card -->
                         <div class="lg:col-span-6">
                             <div class="bg-[#161A18] border border-[#2F3633] rounded-2xl p-6 sm:p-7 shadow-xl">
 
                                 <!-- FORM VIEW -->
                                 <div id="ebook-form-view" class="fade-in">
                                     <div class="mb-5">
-                                        <h3 class="font-display font-bold text-lg sm:text-xl text-[#F5F7F6]">Klaim
-                                            E-Katalog &amp; Penawaran Harga</h3>
-                                        <p class="text-xs text-[#8E9491] mt-1">Isi rencana pesananmu untuk membuka file
-                                            E-Katalog Penawaran PDF &amp; klaim bonus konsultasi desain.</p>
+                                        <h3 class="font-display font-bold text-lg sm:text-xl text-[#F5F7F6]">Klaim Penawaran &amp; E-Katalog PDF</h3>
+                                        <p class="text-xs text-[#8E9491] mt-1">Isi rencana pesananmu untuk membuka file Penawaran Harga SablonHub &amp; klaim bonus mockup desain.</p>
                                     </div>
 
                                     <form id="lead-magnet-form" onsubmit="handleLeadMagnetSubmit(event)"
                                         class="space-y-4">
                                         <div>
                                             <label for="input-nama"
-                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Nama Pemesan /
-                                                Koordinator</label>
+                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Nama Pemesan / Koordinator</label>
                                             <input id="input-nama" type="text" required
                                                 placeholder="Contoh: Andi Pratama"
                                                 class="w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] placeholder-[#6B7280] focus:outline-none transition" />
@@ -813,52 +617,40 @@
                                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                                             <div>
                                                 <label for="input-wa"
-                                                    class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Nomor
-                                                    WhatsApp Aktif</label>
+                                                    class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Nomor WhatsApp Aktif</label>
                                                 <input id="input-wa" type="tel" required placeholder="0812-xxxx-xxxx"
                                                     class="w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] placeholder-[#6B7280] focus:outline-none transition" />
                                             </div>
 
                                             <div>
                                                 <label for="input-jumlah"
-                                                    class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Estimasi
-                                                    Jumlah Order</label>
+                                                    class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Estimasi Jumlah Order</label>
                                                 <select id="input-jumlah"
                                                     class="studio-select w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] focus:outline-none transition">
-                                                    <option value="1 - 11 Pcs (Sample / Satuan)">1 – 11 Pcs (Sample /
-                                                        Satuan)</option>
-                                                    <option value="12 - 24 Pcs (Paket Komunitas)" selected>12 – 24 Pcs
-                                                        (Paket Komunitas)</option>
-                                                    <option value="25 - 50 Pcs (Paket Event)">25 – 50 Pcs (Paket Event)
-                                                    </option>
-                                                    <option value="50+ Pcs (Harga Grosir Besar)">50+ Pcs (Harga Grosir
-                                                        Besar)</option>
+                                                    <option value="1 - 11 Pcs (Sample / Satuan)">1 – 11 Pcs (Sample / Satuan)</option>
+                                                    <option value="12 - 24 Pcs (Paket Komunitas)" selected>12 – 24 Pcs (Paket Komunitas)</option>
+                                                    <option value="25 - 50 Pcs (Paket Event)">25 – 50 Pcs (Paket Event)</option>
+                                                    <option value="50+ Pcs (Harga Grosir Besar)">50+ Pcs (Harga Grosir Besar)</option>
                                                 </select>
                                             </div>
                                         </div>
 
                                         <div>
                                             <label for="input-email"
-                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Alamat
-                                                Email</label>
+                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Alamat Email</label>
                                             <input id="input-email" type="email" required placeholder="nama@email.com"
                                                 class="w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] placeholder-[#6B7280] focus:outline-none transition" />
                                         </div>
 
                                         <div>
                                             <label for="input-kebutuhan"
-                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Kategori
-                                                Pesanan</label>
+                                                class="block text-xs font-medium text-[#A3A9A6] mb-1.5">Kategori Pesanan</label>
                                             <select id="input-kebutuhan"
                                                 class="studio-select w-full bg-[#1C201E] border border-[#2F3633] focus:border-[#29B373] rounded-xl px-4 py-3 text-sm text-[#F5F7F6] focus:outline-none transition">
-                                                <option value="Kaos Komunitas / Organisasi / Kelas">Kaos Komunitas /
-                                                    Organisasi / Kelas</option>
-                                                <option value="Kaos Panitia Event / Acara">Kaos Panitia Event / Acara
-                                                </option>
-                                                <option value="Produksi Brand Clothing / Merch">Produksi Brand Clothing
-                                                    / Merch</option>
-                                                <option value="Order Sample Satuan (Rp 65.000)">Order Sample Satuan (Rp
-                                                    65.000)</option>
+                                                <option value="Kaos Komunitas / Organisasi / Kelas">Kaos Komunitas / Organisasi / Kelas</option>
+                                                <option value="Kaos Panitia Event / Acara">Kaos Panitia Event / Acara</option>
+                                                <option value="Produksi Brand Clothing / Merch">Produksi Brand Clothing / Merch</option>
+                                                <option value="Order Sample Satuan">Order Sample Satuan</option>
                                             </select>
                                         </div>
 
@@ -869,12 +661,11 @@
                                                 <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
                                                 <path d="M7 11V7a5 5 0 0 1 9.9-1" />
                                             </svg>
-                                            <span>Buka E-Katalog &amp; Klaim Penawaran</span>
+                                            <span>Buka Penawaran &amp; E-Katalog SablonHub</span>
                                         </button>
 
                                         <p class="text-[11px] text-[#6B7280] text-center pt-1">
-                                            Gratis tanpa komitmen • Langsung akses file E-Katalog Penawaran di Google
-                                            Drive.
+                                            Gratis tanpa komitmen • Langsung unduh E-Katalog Penawaran &amp; Panduan Singkat di halaman akhir.
                                         </p>
                                     </form>
                                 </div>
@@ -900,9 +691,7 @@
                                                 class="text-[#29B373]">Kak</span>!
                                         </h3>
                                         <p class="text-xs sm:text-sm text-[#8E9491] leading-relaxed max-w-md mx-auto">
-                                            Silakan unduh <strong class="text-[#F5F7F6]">E-Katalog Harga &amp; Penawaran
-                                                Spesial ELVORN (PDF)</strong> di bawah ini, lalu klaim gratis mockup
-                                            atau langsung booking slot produksi.
+                                            Silakan unduh <strong class="text-[#F5F7F6]">Paket Penawaran &amp; E-Katalog Mitra SablonHub (PDF)</strong> di bawah ini, atau langsung pilih studio terverifikasi untuk mengunci tanggal produksi.
                                         </p>
                                     </div>
 
@@ -915,13 +704,13 @@
                                                 <polyline points="7 10 12 15 17 10" />
                                                 <line x1="12" y1="15" x2="12" y2="3" />
                                             </svg>
-                                            <span>Unduh E-Katalog &amp; Daftar Harga (PDF)</span>
+                                            <span>Unduh Penawaran &amp; E-Katalog (PDF)</span>
                                         </a>
 
                                         <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank"
                                             rel="noopener noreferrer"
                                             class="w-full py-3 px-5 rounded-xl bg-[#F5F7F6] hover:bg-white text-[#0B0D0C] font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition">
-                                            <span>Lanjut Booking Slot &amp; Hitung Estimasi</span>
+                                            <span>Pilih Studio Mitra &amp; Cek Kuota Kalender</span>
                                             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"
                                                 stroke="currentColor" stroke-width="2.2">
                                                 <line x1="5" y1="12" x2="19" y2="12" />
@@ -936,7 +725,7 @@
                                                 <path
                                                     d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
                                             </svg>
-                                            <span>Klaim Gratis Mockup &amp; Tanya Promo via WA</span>
+                                            <span>Klaim Voucher Promo &amp; Gratis Mockup via WA</span>
                                         </a>
                                     </div>
 
@@ -954,28 +743,210 @@
                 </div>
             </div>
         </section>
+
+        <!-- =================================================================== -->
+        <!-- 5. PANDUAN SINGKAT ALUR SABLONHUB (DI BAGIAN AKHIR) (#panduan)       -->
+        <!-- =================================================================== -->
+        <section id="panduan" class="py-16 sm:py-20 bg-[#0D100F]">
+            <div class="max-w-[1240px] mx-auto px-5 sm:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                    <div class="max-w-2xl">
+                        <span class="text-xs font-semibold uppercase tracking-widest text-[#8E9491]">Panduan Singkat Penggunaan</span>
+                        <h2 class="font-display font-bold text-2xl sm:text-3xl text-[#F5F7F6] mt-2 leading-tight">
+                            Panduan 5 Tahap Order &amp; Produksi di SablonHub
+                        </h2>
+                        <p class="text-sm text-[#8E9491] mt-2.5 leading-relaxed">
+                            Alur ringkas mulai dari memilih studio terverifikasi, verifikasi DP 50% ke WhatsApp studio, hingga memantau progres produksi di dashboard pesananmu.
+                        </p>
+                    </div>
+                    <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#161A18] border border-[#2F3633] hover:border-[#29B373] text-xs sm:text-sm font-semibold text-[#F5F7F6] transition self-start md:self-auto">
+                        <span>Masuk ke SablonHub</span>
+                        <svg class="w-4 h-4 text-[#29B373]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- 5-Step Flow Grid Matching Exact SablonHub System -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 relative">
+                    <!-- Step 1 -->
+                    <div
+                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="w-9 h-9 rounded-xl bg-[#229A65]/15 border border-[#29B373]/40 text-[#29B373] font-display font-bold text-sm flex items-center justify-center">
+                                    01
+                                </span>
+                                <span class="text-[11px] font-medium text-[#5C6360]">Etalase Mitra</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
+                                Pilih Studio Terverifikasi
+                            </h3>
+                            <p class="text-xs text-[#8E9491] leading-relaxed">
+                                Jelajahi daftar studio mitra yang sudah berstatus <strong class="text-[#D1D5DB] font-medium">approved</strong> di halaman depan marketplace, lalu cek foto portofolio hasil karyanya.
+                            </p>
+                        </div>
+                        <div
+                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#29B373] font-medium">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#29B373]"></span>
+                            Kurasi Super Admin
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div
+                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="w-9 h-9 rounded-xl bg-[#229A65]/15 border border-[#29B373]/40 text-[#29B373] font-display font-bold text-sm flex items-center justify-center">
+                                    02
+                                </span>
+                                <span class="text-[11px] font-medium text-[#5C6360]">Spesifikasi &amp; Slot</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
+                                Atur Spek &amp; Tanggal Kalender
+                            </h3>
+                            <p class="text-xs text-[#8E9491] leading-relaxed">
+                                Masuk ke halaman toko pilihan untuk menentukan bahan kaos, jenis tinta sablon, jumlah pesanan, catatan desain, dan tanggal produksi yang kuotanya masih tersedia.
+                            </p>
+                        </div>
+                        <div
+                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#8E9491] font-medium">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#8E9491]"></span>
+                            Kuota Harian Real-Time
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div
+                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="w-9 h-9 rounded-xl bg-[#D4A857]/15 border border-[#D4A857]/40 text-[#D4A857] font-display font-bold text-sm flex items-center justify-center">
+                                    03
+                                </span>
+                                <span class="text-[11px] font-medium text-[#5C6360]">Invoice &amp; WA</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
+                                Checkout &amp; Kirim Bukti DP 50%
+                            </h3>
+                            <p class="text-xs text-[#8E9491] leading-relaxed">
+                                Setelah kode invoice terbit, buka rincian tagihan dan klik tombol <strong class="text-[#D1D5DB] font-medium">Konfirmasi WhatsApp</strong> yang otomatis terhubung ke admin studio untuk mengirim bukti transfer DP 50%.
+                            </p>
+                        </div>
+                        <div
+                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#D4A857] font-medium">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#D4A857]"></span>
+                            Terhubung Langsung ke Studio
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div
+                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="w-9 h-9 rounded-xl bg-[#229A65]/15 border border-[#29B373]/40 text-[#29B373] font-display font-bold text-sm flex items-center justify-center">
+                                    04
+                                </span>
+                                <span class="text-[11px] font-medium text-[#5C6360]">Kunci Jadwal</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
+                                Verifikasi DP &amp; Kunci Slot
+                            </h3>
+                            <p class="text-xs text-[#8E9491] leading-relaxed">
+                                Owner studio memverifikasi bukti pembayaranmu di dashboard (pilih metode bayar &amp; unggah bukti transfer) sehingga jadwal produksi pada tanggal tersebut resmi terkunci.
+                            </p>
+                        </div>
+                        <div
+                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#29B373] font-medium">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#29B373]"></span>
+                            Slot Aman Tanpa Bentrok
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div
+                        class="bg-[#131615] border border-[#242927] hover:border-[#29B373]/60 rounded-2xl p-5 flex flex-col justify-between transition relative">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="w-9 h-9 rounded-xl bg-[#229A65] text-white font-display font-bold text-sm flex items-center justify-center shadow">
+                                    05
+                                </span>
+                                <span class="text-[11px] font-medium text-[#5C6360]">Live Progress</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-base text-[#F5F7F6] mb-2 leading-snug">
+                                Pantau Produksi Hingga Selesai
+                            </h3>
+                            <p class="text-xs text-[#8E9491] leading-relaxed">
+                                Lacak pergerakan tahapan produksi langsung dari dashboard pesananmu: <strong class="text-[#D1D5DB] font-medium">Antrean &rarr; Setting Film &rarr; Sablon &rarr; Finishing &amp; QC &rarr; Selesai</strong>.
+                            </p>
+                        </div>
+                        <div
+                            class="mt-4 pt-3 border-t border-[#1E2321] flex items-center gap-1.5 text-[11px] text-[#F5F7F6] font-medium">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#F5F7F6]"></span>
+                            Update Real-Time dari Studio
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Compact Partner Info Strip (Mitra Studio Flow) -->
+                <div
+                    class="mt-8 bg-[#131615] border border-[#242927] rounded-2xl p-5 sm:p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-md bg-[#229A65]/15 text-[#29B373] text-[11px] font-semibold">
+                                INFO MITRA STUDIO
+                            </span>
+                            <h4 class="font-display font-semibold text-sm sm:text-base text-[#F5F7F6]">
+                                Punya Workshop atau Studio Sablon Sendiri?
+                            </h4>
+                        </div>
+                        <p class="text-xs text-[#8E9491] leading-relaxed max-w-3xl">
+                            Daftarkan studionya di halaman registrasi mitra (isi profil studio, kota, &amp; nomor WhatsApp aktif). Setelah status disetujui (<strong class="text-[#D1D5DB]">approved</strong>) oleh Super Admin, kamu bisa langsung mengatur katalog harga bahan &amp; tinta, portofolio, hingga kapasitas kuota produksi harian di kalender dashboard.
+                        </p>
+                    </div>
+                    <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank" rel="noopener noreferrer"
+                        class="shrink-0 px-4 py-2.5 rounded-xl border border-[#2F3633] hover:border-[#29B373] bg-[#1C201E] text-xs font-semibold text-[#F5F7F6] transition">
+                        Daftar Sebagai Mitra Studio
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- ===================================================================== -->
     <!-- 6. FOOTER                                                             -->
     <!-- ===================================================================== -->
-    <footer class="border-t border-[#1E2321] bg-[#0D100F]">
+    <footer class="border-t border-[#1E2321] bg-[#0B0D0C]">
         <div class="max-w-[1240px] mx-auto px-5 sm:px-8 py-12">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start pb-10 border-b border-[#1E2321]">
                 <!-- Brand Info -->
                 <div class="md:col-span-5 space-y-4">
                     <a href="#top" class="inline-flex items-center gap-2.5 select-none">
-                        <svg class="h-7 w-auto" viewBox="0 0 88 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <ellipse cx="44" cy="22" rx="39" ry="12" transform="rotate(-18 44 22)" stroke="#F5F7F6"
-                                stroke-width="2.2" />
-                            <path d="M24 27L34 12H56L52 17H38L35.5 21H48L45 25.5H32.5L29.5 30H47L44 35H20L24 27Z"
-                                fill="#F5F7F6" />
-                            <path d="M53 14L65 14L51 33H44L53 14Z" fill="#F5F7F6" />
-                        </svg>
-                        <span class="font-display font-semibold tracking-[0.14em] text-[#F5F7F6] text-lg">ELVORN</span>
+                        <div class="w-8 h-8 rounded-lg bg-[#229A65]/15 border border-[#29B373]/40 flex items-center justify-center text-[#29B373]">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="3" />
+                                <path d="M7 9h10" />
+                                <path d="M8 14h8" />
+                                <path d="M12 9v8" />
+                            </svg>
+                        </div>
+                        <span class="font-display font-bold tracking-tight text-[#F5F7F6] text-lg">
+                            Sablon<span class="text-[#29B373]">Hub</span>
+                        </span>
                     </a>
                     <p class="text-sm text-[#8E9491] max-w-sm leading-relaxed">
-                        Studio Sablon Kaos &amp; Apparel dengan sistem pre-order transparan.
+                        Marketplace &amp; sistem booking produksi studio sablon kaos terverifikasi dengan kalender kuota real-time.
                     </p>
                 </div>
 
@@ -983,22 +954,20 @@
                 <div class="md:col-span-3 space-y-3">
                     <h4 class="font-display font-semibold text-sm text-[#F5F7F6]">Navigasi Cepat</h4>
                     <ul class="space-y-2 text-sm text-[#8E9491]">
-                        <li><a href="#profil" class="hover:text-[#F5F7F6] transition">Kenapa ELVORN</a></li>
-                        <li><a href="#alur-pemesanan" class="hover:text-[#F5F7F6] transition">Cara Order</a></li>
-                        <li><a href="#lead-magnet" class="hover:text-[#F5F7F6] transition">Penawaran &amp; Katalog</a>
-                        </li>
+                        <li><a href="#penawaran" class="hover:text-[#F5F7F6] transition">Promo &amp; Keunggulan</a></li>
+                        <li><a href="#lead-magnet" class="hover:text-[#F5F7F6] transition">Klaim Penawaran &amp; Katalog</a></li>
+                        <li><a href="#panduan" class="hover:text-[#F5F7F6] transition">Panduan Order</a></li>
                     </ul>
                 </div>
 
-                <!-- Booking App Link -->
+                <!-- Marketplace App Link -->
                 <div class="md:col-span-4 space-y-3 md:text-right">
                     <h4 class="font-display font-semibold text-sm text-[#F5F7F6]">Siap Mulai Produksi?</h4>
-                    <p class="text-xs text-[#8E9491]">Cek kalender kuota harian dan hitung estimasi pesanan langsung di
-                        aplikasi kami.</p>
+                    <p class="text-xs text-[#8E9491]">Pilih studio terverifikasi, cek kuota kalender harian, dan kunci jadwalmu sekarang.</p>
                     <div class="pt-1">
                         <a href="https://nd4nnnn.github.io/Web-Order-Booking/" target="_blank" rel="noopener noreferrer"
                             class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#F5F7F6] hover:bg-white text-[#0B0D0C] font-semibold text-sm transition shadow">
-                            <span>Buka Aplikasi Booking ELVORN</span>
+                            <span>Buka Marketplace SablonHub</span>
                             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2.2">
                                 <line x1="5" y1="12" x2="19" y2="12" />
@@ -1011,8 +980,8 @@
 
             <!-- Copyright -->
             <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#6B7280]">
-                <p>&copy; 2026 ELVORN Apparel. Seluruh hak cipta dilindungi.</p>
-                <p>Cotton Combed 30s/24s &bull; DTF &amp; Plastisol Studio</p>
+                <p>&copy; 2026 SablonHub Indonesia. Seluruh hak cipta dilindungi.</p>
+                <p>Verified Partner Studios &bull; Real-Time Production Tracking</p>
             </div>
         </div>
     </footer>
@@ -1110,7 +1079,15 @@
                 const downloadBtn = document.getElementById('btn-download-gdrive');
                 if (downloadBtn) downloadBtn.href = EBOOK_GDRIVE_LINK;
 
-                const waMessage = `Halo Admin ELVORN, saya ${nama} sudah klaim E-Katalog & Penawaran Spesial Pelanggan.\n\nDetail Rencana Pesanan:\n• Kategori: ${kebutuhan}\n• Estimasi Jumlah: ${jumlah}\n• Email: ${email}\n• No. WA: ${wa}\n\nSaya mau klaim gratis mockup desain & tanya penawaran harganya ya.`;
+                const waMessage = `Halo Tim SablonHub, saya ${nama} sudah klaim Penawaran Spesial & E-Katalog Mitra.
+
+Detail Rencana Pesanan:
+• Kategori: ${kebutuhan}
+• Estimasi Jumlah: ${jumlah}
+• Email: ${email}
+• No. WA: ${wa}
+
+Saya mau klaim voucher promo & rekomendasi studio mitra terverifikasi ya.`;
                 const waBtn = document.getElementById('btn-wa-consult');
                 if (waBtn) {
                     waBtn.href = `https://wa.me/${WHATSAPP_ADMIN}?text=${encodeURIComponent(waMessage)}`;
@@ -1119,9 +1096,9 @@
                 document.getElementById('ebook-form-view').classList.add('hidden');
                 document.getElementById('ebook-success-view').classList.remove('hidden');
 
-                showToast('Penawaran terbuka! Silakan unduh E-Katalog Harga.');
+                showToast('Penawaran terbuka! Silakan unduh E-Katalog Mitra SablonHub.');
             } catch (err) {
-                console.error('Gagal memproses form E-Katalog:', err);
+                console.error('Gagal memproses form Penawaran:', err);
                 showToast('Terjadi kesalahan saat membuka penawaran. Silakan coba lagi.', 'error');
             }
         }
